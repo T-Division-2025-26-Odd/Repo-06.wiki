@@ -37,6 +37,6 @@ Angular velocity=(speed/60)2pi
 
 =3.142rad/sec
 
-Torque=12/3.142 RAD/SEC
+Torque=12/4.28 RAD/SEC
 
 T=2.8Nm
