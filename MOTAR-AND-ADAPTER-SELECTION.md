@@ -5,7 +5,7 @@
 
 DC MOTOR AND ADAPTER SELECTION
 
-100rpm DC MOTOR
+60rpm DC MOTOR
 
 Angular velocity=(speed/60)2pi
 
@@ -13,11 +13,23 @@ Angular velocity=(speed/60)2pi
 
 =10.47 rad/sec
 
-Torque= 12W/10.47 RAD/SEC
+Torque= 12W/5.71 RAD/SEC
 
-T=1.14 NM
+T=2.1NM
 
-30rpm DC MOTOR
+60rpm DC MOTOR
+
+Angular velocity=(speed/60)2pi
+
+=30/602pi
+
+=3.142rad/sec
+
+Torque=12/5 RAD/SEC
+
+T=2.4 Nm
+
+60rpm DC MOTOR
 
 Angular velocity=(speed/60)2pi
 
@@ -27,16 +39,4 @@ Angular velocity=(speed/60)2pi
 
 Torque=12/3.142 RAD/SEC
 
-T=3.819Nm
-
-30rpm DC MOTOR
-
-Angular velocity=(speed/60)2pi
-
-=30/602pi
-
-=3.142rad/sec
-
-Torque=12/3.142 RAD/SEC
-
-T=3.819Nm
+T=2.8Nm
